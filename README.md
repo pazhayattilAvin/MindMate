@@ -7,6 +7,18 @@ A fully offline mental health support app built using **React Native + Expo**. D
 -  Stay secure with a PIN lock
 -  Get AI-generated advice based on mood (optional)
 
+## Project diagrams
+
+| Mood history | Journal | Breathing |
+| --- | --- | --- |
+| ![Log a mood, Save locally, Review trend](mood-history.svg) | ![Write an entry, Save a note, Read it later](journal.svg) | ![Open exercise, Watch animation, Follow rhythm](breathing.svg) |
+
+## Run locally
+
+Install the dependencies with `npm install`, then start Expo with `npx expo start`. Open the project on a compatible device or emulator. Start with the PIN screen, record a sample mood and review the history chart. Try a journal entry or a guided breathing session from the mood screen.
+
+The core tracking and journal features use local device storage. Optional online advice can require a network connection. Use sample entries for demonstrations.
+
 ##  Features
 - Mood tracker with history chart
 - Lottie breathing animation
