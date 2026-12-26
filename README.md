@@ -7,11 +7,13 @@ A fully offline mental health support app built using **React Native + Expo**. D
 -  Stay secure with a PIN lock
 -  Get AI-generated advice based on mood (optional)
 
-## Project diagrams
+## Screenshots
 
-| Mood history | Journal | Breathing |
+These React Native screens ran in a local web harness with fictional journal entries. The chart shows several check-ins on the same day.
+
+| Daily check-in | Mood history | Journal entries |
 | --- | --- | --- |
-| ![Log a mood, Save locally, Review trend](mood-history.svg) | ![Write an entry, Save a note, Read it later](journal.svg) | ![Open exercise, Watch animation, Follow rhythm](breathing.svg) |
+| ![Daily check-in](check-in.jpg) | ![Mood history](mood-chart.jpg) | ![Journal entries](journal-entries.jpg) |
 
 ## Run locally
 
@@ -33,7 +35,7 @@ The core tracking and journal features use local device storage. Optional online
 - lottie-react-native
 - OpenAI API (for mood advice, optional)
 
-##  Screenshots
+## Earlier mobile screenshots
 ![WhatsApp Image 2025-06-11 at 16 50 13_48a1bfd2](https://github.com/user-attachments/assets/9505fd89-9324-47bd-b826-6a229eef7f3c)
 ![WhatsApp Image 2025-06-11 at 16 50 12_0e3e3d83](https://github.com/user-attachments/assets/2eb6c67c-25e7-4a7b-b54b-c4aa7458bcef)
 ![WhatsApp Image 2025-06-11 at 16 50 12_7d644d8d](https://github.com/user-attachments/assets/d0b6733c-c470-4ea0-a889-a462cd331431)
